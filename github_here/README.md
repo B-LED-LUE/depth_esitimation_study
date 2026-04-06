@@ -2,6 +2,8 @@
 
 Visualizing the evolution of monocular depth estimation from CNN-era MiDaS to metric-depth Depth Anything V2, using a unified inference pipeline.
 
+Here is the link to further explain of Depth Estimation[https://medium.com/p/8c513d322ee1?postPublishedType=initial]
+
 ---
 
 ## Models
